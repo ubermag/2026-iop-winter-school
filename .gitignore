@@ -1,0 +1,21 @@
+# local tools and environments
+.tools/
+.ipynb_checkpoints/
+__pycache__/
+
+# simulation output written by oommfc next to the notebooks
+notebooks/*/
+!notebooks/figures/
+notebooks/_*.ipynb
+dev/*/
+
+# build/preview scratch
+slides/_render/
+slides/assets/eq/
+slides/assets/qr/
+slides/preview/
+
+# temporary OOMMF folders of slides/sims/sims.py
+slides/sims/data/_work-*/
+
+.DS_Store
